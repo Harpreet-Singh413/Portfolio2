@@ -1,0 +1,44 @@
+:root {
+  /* Engineering Dossier Color Tokens */
+  --bg: #090a0d;
+  --surface: #111319;
+  --surface-elevated: #161822;
+  --border: #222634;
+  --border-subtle: #181a24;
+  
+  --text-primary: #f8f9fc;
+  --text-secondary: #aeb5c6;
+  --text-muted: #81889c;
+  
+  /* Restrained Engineering Accent */
+  --accent: #10b981;
+  --accent-glow: rgba(16, 185, 129, 0.15);
+  --focus: #10b981;
+
+  /* Spacing & Layout Tokens */
+  --container-max-w: 1200px;
+  --header-height: 64px;
+
+  /* Motion & Easing */
+  --ease-dossier: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

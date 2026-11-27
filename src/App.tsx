@@ -1,0 +1,48 @@
+import React from 'react';
+import { Navbar } from './components/layout/Navbar';
+import { Hero } from './components/sections/Hero';
+import { About } from './components/sections/About';
+import { Skills } from './components/sections/Skills';
+import { Projects } from './components/sections/Projects';
+import { Education } from './components/sections/Education';
+import { Experience } from './components/sections/Experience';
+import { Contact } from './components/sections/Contact';
+import { Footer } from './components/sections/Footer';
+
+export const App: React.FC = () => {
+  return (
+    <div className="min-h-screen bg-dossier-bg text-dossier-primary selection:bg-dossier-accent selection:text-dossier-bg">
+      {/* Persistent Accessible Navigation (Not a section) */}
+      <Navbar />
+
+      {/* Exactly 8 Primary Sections in PRD Specified Order */}
+      <main id="main-content">
+        {/* 1. Hero */}
+        <Hero />
+
+        {/* 2. About */}
+        <About />
+
+        {/* 3. Skills */}
+        <Skills />
+
+        {/* 4. Projects */}
+        <Projects />
+
+        {/* 5. Education */}
+        <Education />
+
+        {/* 6. Experience */}
+        <Experience />
+
+        {/* 7. Contact */}
+        <Contact />
+      </main>
+
+      {/* 8. Footer */}
+      <Footer />
+    </div>
+  );
+};
+
+export default App;
