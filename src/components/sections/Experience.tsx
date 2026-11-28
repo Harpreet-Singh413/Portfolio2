@@ -11,8 +11,8 @@ export const Experience: React.FC = () => {
       <Container>
         <SectionHeader
           number="06"
-          title="PROFESSIONAL EXPERIENCE"
-          subtitle="Industry internship, engineering practice, and practical collaborative contributions"
+          title="Experience"
+          subtitle="Real code, real team, real deadlines."
           metadata="WORK HISTORY // VERIFIED TIMELINE"
         />
 

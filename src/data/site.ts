@@ -11,8 +11,8 @@ export const siteConfig = {
   tagline: "I build practical software systems with a focus on backend engineering and intelligent applications.",
   avatar: "/images/harpreet-singh.jpg",
   about: {
-    heading: "ABOUT",
-    primaryStatement: "I BUILD SOFTWARE THAT SOLVES ACTUAL PROBLEMS.",
+    heading: "About",
+    primaryStatement: "I build software that solves actual problems.",
     body: "I’m a software engineering student focused on Java, Spring Boot and backend development, while exploring AI and modern web technologies.",
   },
   resume: {

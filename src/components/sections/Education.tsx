@@ -11,8 +11,8 @@ export const Education: React.FC = () => {
       <Container>
         <SectionHeader
           number="05"
-          title="ACADEMIC BACKGROUND"
-          subtitle="Formal computer applications curriculum, foundational coursework, and verified evaluation records"
+          title="Education"
+          subtitle="Where the fundamentals come from."
           metadata="CREDENTIALS // ACADEMIC DOSSIER"
         />
 
@@ -28,7 +28,7 @@ export const Education: React.FC = () => {
                     <span>{edu.period}</span>
                   </div>
                   <div className="text-[11px] text-dossier-muted">
-                    RECORD // VERIFIED
+                    Education record
                   </div>
                 </div>
 

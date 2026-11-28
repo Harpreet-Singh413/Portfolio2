@@ -10,8 +10,8 @@ export const Projects: React.FC = () => {
       <Container>
         <SectionHeader
           number="04"
-          title="FEATURED SOFTWARE SYSTEMS"
-          subtitle="Production architectures, scheduled cron jobs, and full-stack software systems"
+          title="Selected work"
+          subtitle="Two full-stack systems, built end to end and deployed."
           metadata="ARCHIVES // EVIDENCE OF WORK"
         />
 

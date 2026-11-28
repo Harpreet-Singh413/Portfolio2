@@ -12,6 +12,7 @@ export interface Project {
   description: string;
   stack: string[];
   features: string[];
+  image?: string; // e.g. "/images/projects/leetboard.png"
   links: {
     live: string;
     github: string;
@@ -23,7 +24,7 @@ export const projectsData: Project[] = [
   {
     number: "01",
     id: "leetboard",
-    title: "LEETBOARD",
+    title: "LeetBoard",
     tagline: "Competitive LeetCode progress tracker with real-time leaderboards & automated synchronization",
     description: "A competitive LeetCode progress tracker engineered with real-time leaderboards, Google OAuth2 authentication, and automated statistics synchronization. Solves the friction of manual progress tracking by continuously polling the official LeetCode GraphQL API on a scheduled cron cadence.",
     stack: [
@@ -62,8 +63,8 @@ export const projectsData: Project[] = [
   {
     number: "02",
     id: "student-management-system",
-    title: "STUDENT MANAGEMENT SYSTEM",
-    tagline: "Role-aware academic platform enforcing ownership, RBAC, and examination telemetry",
+    title: "Student Management System",
+    tagline: "Role-aware academic platform enforcing ownership, RBAC, and exam grading",
     description: "A comprehensive academic management system designed around strict role-based access control, secure student and teacher records, attendance monitoring, and examination grading pipelines. Implements fine-grained ownership enforcement across administrative boundaries.",
     stack: [
       "Java",

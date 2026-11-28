@@ -50,7 +50,7 @@ export const ContactForm: React.FC = () => {
       <div className="flex items-center justify-between pb-3 border-b border-dossier-border-subtle font-mono text-xs text-dossier-muted uppercase">
         <span className="flex items-center gap-1.5">
           <span className="w-1.5 h-1.5 rounded-full bg-dossier-accent" />
-          COMMUNICATION DISPATCH PROTOCOL
+          SEND A MESSAGE
         </span>
         <span className="text-dossier-secondary">SECURE INQUIRY</span>
       </div>
@@ -108,11 +108,11 @@ export const ContactForm: React.FC = () => {
 
       {/* Honest Feedback States */}
       {status === 'success' && (
-        <div className="p-4 bg-emerald-950/40 border border-emerald-500/40 text-emerald-300 font-mono text-xs flex items-start gap-2.5">
-          <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+        <div className="p-4 bg-amber-950/40 border border-amber-500/40 text-amber-300 font-mono text-xs flex items-start gap-2.5">
+          <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
           <div>
             <div className="font-bold uppercase tracking-wider">TRANSMISSION CONFIRMED</div>
-            <p className="mt-0.5 text-emerald-200/90 font-sans">
+            <p className="mt-0.5 text-amber-200/90 font-sans">
               Your inquiry has been successfully transmitted. Harpreet will review and follow up shortly.
             </p>
           </div>

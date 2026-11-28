@@ -1,19 +1,19 @@
 :root {
   /* Engineering Dossier Color Tokens */
-  --bg: #090a0d;
-  --surface: #111319;
-  --surface-elevated: #161822;
-  --border: #222634;
-  --border-subtle: #181a24;
+  --bg: #0c0b0a;
+  --surface: #131110;
+  --surface-elevated: #1b1816;
+  --border: #2b2622;
+  --border-subtle: #1e1a17;
   
-  --text-primary: #f8f9fc;
-  --text-secondary: #aeb5c6;
-  --text-muted: #81889c;
+  --text-primary: #f3eee6;
+  --text-secondary: #b9b1a5;
+  --text-muted: #877f73;
   
   /* Restrained Engineering Accent */
-  --accent: #10b981;
-  --accent-glow: rgba(16, 185, 129, 0.15);
-  --focus: #10b981;
+  --accent: #e9a45f;
+  --accent-glow: rgba(233, 164, 95, 0.14);
+  --focus: #e9a45f;
 
   /* Spacing & Layout Tokens */
   --container-max-w: 1200px;

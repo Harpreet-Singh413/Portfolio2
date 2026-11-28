@@ -12,7 +12,7 @@ export const About: React.FC = () => {
         <SectionHeader
           number="02"
           title={siteConfig.about.heading}
-          subtitle="Engineering philosophy, core focus areas, and technical objectives"
+          subtitle="The short version of how I think about building software."
           metadata="IDENTITY DOSSIER // PROFILE"
         />
 
@@ -20,7 +20,7 @@ export const About: React.FC = () => {
           
           {/* Left Column: Bold Editorial Primary Statement */}
           <Reveal direction="up" delay={100} duration={600} className="lg:col-span-7 space-y-6">
-            <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-dossier-primary tracking-tight uppercase leading-tight">
+            <h3 className="font-serif text-5xl sm:text-6xl md:text-7xl text-dossier-primary tracking-tight leading-[1.02]">
               {siteConfig.about.primaryStatement}
             </h3>
 
@@ -35,7 +35,7 @@ export const About: React.FC = () => {
                 className="group inline-flex items-center gap-2 px-5 py-2.5 font-mono text-xs uppercase tracking-wider font-medium text-dossier-primary bg-dossier-surface hover:bg-dossier-surface-elevated border border-dossier-border hover:border-dossier-accent transition-colors"
               >
                 <FileDown className="w-4 h-4 text-dossier-accent transition-transform duration-200 group-hover:-translate-y-0.5" />
-                <span>Download Complete Resume</span>
+                <span>Download resume</span>
               </a>
             </div>
           </Reveal>
@@ -44,7 +44,7 @@ export const About: React.FC = () => {
           <Reveal direction="left" delay={200} duration={600} className="lg:col-span-5">
             <div className="bg-dossier-surface border border-dossier-border p-6 sm:p-8 space-y-6 hover:border-dossier-accent/40 transition-colors duration-300">
               <div className="font-mono text-xs text-dossier-muted uppercase tracking-widest pb-3 border-b border-dossier-border-subtle flex items-center justify-between">
-                <span>// ENGINEERING CRITERIA</span>
+                <span>How I work</span>
                 <Compass className="w-4 h-4 text-dossier-accent" />
               </div>
 
@@ -87,8 +87,8 @@ export const About: React.FC = () => {
               </div>
 
               <div className="pt-4 border-t border-dossier-border-subtle font-mono text-[11px] text-dossier-muted flex justify-between">
-                <span>ORIENTATION: BACKEND & SYSTEMS</span>
-                <span className="text-dossier-accent">EST. 2024–PRESENT</span>
+                <span>Backend &amp; systems</span>
+                <span className="text-dossier-accent">Since 2024</span>
               </div>
             </div>
           </Reveal>

@@ -29,7 +29,7 @@ export const Footer: React.FC = () => {
                 Software Engineer specializing in Java, Spring Boot, distributed backend services, and modern responsive interfaces.
               </p>
               <div className="font-mono text-[11px] text-dossier-muted">
-                DOSSIER REVISION: 2026.04 // COMPILED IN JAMSHEDPUR, IN
+                Designed &amp; built in Jamshedpur, India
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export const Footer: React.FC = () => {
         <Reveal direction="none" duration={500} delay={250}>
           <div className="pt-6 border-t border-dossier-border-subtle flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-dossier-muted">
             <div>
-              &copy; 2026 Harpreet Singh. Engineering Dossier.
+              &copy; 2026 Harpreet Singh. All rights reserved.
             </div>
             <div>
               BUILT WITH REACT · VITE · TYPESCRIPT · TAILWIND CSS

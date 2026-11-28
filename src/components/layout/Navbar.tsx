@@ -27,9 +27,6 @@ export const Navbar: React.FC = () => {
           >
             <span className="w-2 h-2 rounded-full bg-dossier-accent animate-pulse" />
             <span className="tracking-widest">HARPREET SINGH</span>
-            <span className="hidden sm:inline-block font-mono text-[11px] text-dossier-muted group-hover:text-dossier-secondary">
-              // SWE
-            </span>
           </a>
 
           {/* Desktop Navigation Links */}

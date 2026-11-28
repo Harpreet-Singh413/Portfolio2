@@ -21,8 +21,8 @@ export const Contact: React.FC = () => {
       <Container>
         <SectionHeader
           number="07"
-          title="COMMUNICATION & INQUIRIES"
-          subtitle="Direct channel for internship opportunities, technical collaborations, and software inquiries"
+          title="Let’s talk"
+          subtitle="Open to internships and collaborations. I usually reply within a day."
           metadata="DISPATCH // SECURE COMMS"
         />
 
