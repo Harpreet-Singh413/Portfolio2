@@ -7,7 +7,7 @@ import { Reveal } from '../motion/Reveal';
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg">
+    <section id="about" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg/85 backdrop-blur-[2px]">
       <Container>
         <SectionHeader
           number="02"

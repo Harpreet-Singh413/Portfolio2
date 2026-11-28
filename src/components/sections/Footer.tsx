@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer id="footer" className="bg-dossier-bg border-t border-dossier-border pt-16 sm:pt-24 pb-12 overflow-hidden">
+    <footer id="footer" className="relative z-10 bg-dossier-bg/85 backdrop-blur-[2px] border-t border-dossier-border pt-16 sm:pt-24 pb-12 overflow-hidden">
       <Container>
         {/* Navigation & Coordinates Header */}
         <Reveal direction="up" duration={600}>

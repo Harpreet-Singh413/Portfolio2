@@ -7,7 +7,7 @@ import { Info } from 'lucide-react';
 
 export const Skills: React.FC = () => {
   return (
-    <section id="skills" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg">
+    <section id="skills" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg/85 backdrop-blur-[2px]">
       <Container>
         <SectionHeader
           number="03"

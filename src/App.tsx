@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
@@ -9,14 +9,24 @@ import { Experience } from './components/sections/Experience';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/sections/Footer';
 
+// Code-split 3D background so initial DOM paint is instantaneous
+const Dossier3DBackground = lazy(() =>
+  import('./components/ui/Dossier3DBackground').then((m) => ({ default: m.Dossier3DBackground }))
+);
+
 export const App: React.FC = () => {
   return (
-    <div className="min-h-screen bg-dossier-bg text-dossier-primary selection:bg-dossier-accent selection:text-dossier-bg">
+    <div className="relative min-h-screen bg-dossier-bg text-dossier-primary selection:bg-dossier-accent selection:text-dossier-bg">
+      {/* 3D Digital Topology & Network Constellation Canvas */}
+      <Suspense fallback={null}>
+        <Dossier3DBackground />
+      </Suspense>
+
       {/* Persistent Accessible Navigation (Not a section) */}
       <Navbar />
 
       {/* Exactly 8 Primary Sections in PRD Specified Order */}
-      <main id="main-content">
+      <main id="main-content" className="relative z-10">
         {/* 1. Hero */}
         <Hero />
 
