@@ -50,9 +50,6 @@ export const Experience: React.FC = () => {
 
                 {/* Factual Bullet Points */}
                 <div className="space-y-3">
-                  <div className="font-mono text-xs text-dossier-muted uppercase tracking-wider">
-                    // SCOPE OF WORK & CONTRIBUTIONS
-                  </div>
                   <ul className="space-y-2.5">
                     {exp.points.map((point, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-sm text-dossier-secondary leading-relaxed hover:text-dossier-primary transition-colors">

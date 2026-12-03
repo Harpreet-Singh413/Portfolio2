@@ -9,7 +9,8 @@ export const siteConfig = {
   role: "SOFTWARE ENGINEER",
   discipline: "JAVA · SPRING BOOT · AI · WEB",
   tagline: "I build practical software systems with a focus on backend engineering and intelligent applications.",
-  avatar: "/images/harpreet-singh.jpg",
+  heroBackground: "/images/golden-planet-hero.jpg",
+  avatar: "/images/harpreet-portrait.jpg",
   about: {
     heading: "About",
     primaryStatement: "I build software that solves actual problems.",

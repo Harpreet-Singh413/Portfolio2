@@ -48,6 +48,7 @@ export const projectsData: Project[] = [
       "Reactive WebClient integration for low-latency external queries",
       "Responsive, data-dense editorial interface"
     ],
+    image: "/images/projects/leetboard.jpg",
     links: {
       live: "https://leet-board-ebon.vercel.app",
       github: "https://github.com/Harpreet-Singh413/LeetBoard"
@@ -90,6 +91,7 @@ export const projectsData: Project[] = [
       "Paginated, filtered REST APIs compliant with OpenAPI 3.0 specs",
       "Comprehensive unit and integration test suites with JUnit and Mockito"
     ],
+    image: "/images/projects/student-management-system.png",
     links: {
       live: "https://student-management-system-two-fawn.vercel.app",
       github: "https://github.com/Harpreet-Singh413/Student_Management_System"

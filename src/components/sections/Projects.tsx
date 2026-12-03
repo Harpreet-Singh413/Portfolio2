@@ -16,7 +16,7 @@ export const Projects: React.FC = () => {
         />
 
         {/* Case Study Panels */}
-        <div className="space-y-12 sm:space-y-16">
+        <div className="space-y-16 sm:space-y-24">
           {projectsData.map((project) => (
             <ProjectPanel key={project.id} project={project} />
           ))}

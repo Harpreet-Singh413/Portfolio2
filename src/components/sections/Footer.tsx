@@ -35,9 +35,6 @@ export const Footer: React.FC = () => {
 
             {/* Social Nodes & Direct Links (4 cols) */}
             <div className="md:col-span-4 space-y-2">
-              <div className="font-mono text-xs text-dossier-muted uppercase tracking-wider mb-2">
-                // NETWORK COORDINATES
-              </div>
               <div className="flex flex-wrap gap-4 font-mono text-xs">
                 <a
                   href={siteConfig.socials.github}
