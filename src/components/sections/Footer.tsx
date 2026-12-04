@@ -93,13 +93,13 @@ export const Footer: React.FC = () => {
         </Reveal>
 
         {/* Large Typographic Closing Signature */}
-        <Reveal direction="up" duration={700} delay={150}>
+        {/* <Reveal direction="up" duration={700} delay={150}>
           <div className="pt-12 pb-8 select-none overflow-hidden">
             <div className="text-4xl sm:text-6xl md:text-7xl lg:text-[6.8vw] font-black leading-none tracking-tightest uppercase text-dossier-surface-elevated/40 hover:text-dossier-surface-elevated/70 transition-colors duration-300 font-sans whitespace-nowrap">
               HARPREET SINGH
             </div>
           </div>
-        </Reveal>
+        </Reveal> */}
 
         {/* Bottom Technical Notice */}
         <Reveal direction="none" duration={500} delay={250}>
