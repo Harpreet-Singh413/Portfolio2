@@ -43,12 +43,12 @@ export const Hero: React.FC = () => {
           />
         </div>
 
-        {/* Seamless top & bottom edge melt into obsidian theme */}
+        {/* Seamless top & bottom edge melt into #0B0908 obsidian theme */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(12,11,10,0.88) 0%, rgba(12,11,10,0.18) 22%, rgba(12,11,10,0.12) 62%, rgba(12,11,10,0.82) 86%, #0c0b0a 100%)',
+              'linear-gradient(180deg, rgba(11,9,8,0.88) 0%, rgba(11,9,8,0.18) 22%, rgba(11,9,8,0.12) 62%, rgba(11,9,8,0.82) 86%, #0b0908 100%)',
           }}
         />
 
@@ -57,7 +57,7 @@ export const Hero: React.FC = () => {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse 76% 70% at 50% 44%, transparent 26%, rgba(12,11,10,0.62) 72%, #0c0b0a 100%)',
+              'radial-gradient(ellipse 76% 70% at 50% 44%, transparent 26%, rgba(11,9,8,0.62) 72%, #0b0908 100%)',
           }}
         />
 
@@ -66,7 +66,7 @@ export const Hero: React.FC = () => {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse 52% 40% at 50% 47%, rgba(12,11,10,0.64) 0%, rgba(12,11,10,0.28) 58%, transparent 100%)',
+              'radial-gradient(ellipse 52% 40% at 50% 47%, rgba(11,9,8,0.64) 0%, rgba(11,9,8,0.28) 58%, transparent 100%)',
           }}
         />
       </div>

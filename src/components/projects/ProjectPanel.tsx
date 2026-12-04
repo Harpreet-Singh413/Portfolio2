@@ -31,7 +31,7 @@ const Visual: React.FC<{ project: Project }> = ({ project }) => {
     >
       <div
         ref={ref}
-        className="relative rounded-xl border border-dossier-border bg-dossier-surface overflow-hidden shadow-2xl shadow-black/50 transition-all duration-300 ease-out group-hover:border-dossier-accent/50"
+        className="relative rounded-xl border border-dossier-border bg-[#131110]/85 backdrop-blur-sm overflow-hidden shadow-2xl shadow-black/50 transition-all duration-300 ease-out group-hover:border-dossier-accent"
       >
         {project.image && (
           <img
@@ -88,7 +88,7 @@ export const ProjectPanel: React.FC<{ project: Project }> = ({ project }) => {
               {project.stack.slice(0, 6).map((t) => (
                 <span
                   key={t}
-                  className="rounded-full border border-dossier-border bg-dossier-surface/60 px-3 py-1 font-mono text-[11px] text-dossier-secondary transition-colors hover:border-dossier-accent hover:text-dossier-accent"
+                  className="rounded-full border border-dossier-border bg-[#131110]/75 backdrop-blur-sm px-3 py-1 font-mono text-[11px] text-dossier-secondary transition-colors hover:border-dossier-accent hover:text-dossier-accent"
                 >
                   {t}
                 </span>

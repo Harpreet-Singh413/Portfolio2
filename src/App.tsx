@@ -10,10 +10,12 @@ import { Contact } from './components/sections/Contact';
 import { Footer } from './components/sections/Footer';
 import { Ambient } from './components/ui/Ambient';
 import { Marquee } from './components/ui/Marquee';
+import { ObsidianWaveBackground } from './components/ui/ObsidianWaveBackground';
 
 export const App: React.FC = () => {
   return (
-    <div className="relative min-h-screen bg-dossier-bg text-dossier-primary selection:bg-dossier-accent selection:text-dossier-bg">
+    <div className="relative isolate min-h-screen text-dossier-primary selection:bg-dossier-accent selection:text-dossier-bg">
+      <ObsidianWaveBackground />
       <Ambient />
 
       {/* Persistent Accessible Navigation (Not a section) */}

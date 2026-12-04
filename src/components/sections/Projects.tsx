@@ -6,12 +6,11 @@ import { ProjectPanel } from '../projects/ProjectPanel';
 
 export const Projects: React.FC = () => {
   return (
-    <section id="projects" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg/85 backdrop-blur-[2px]">
+    <section id="projects" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
           number="04"
           title="Selected work"
-          subtitle="Two full-stack systems, built end to end and deployed."
           metadata="ARCHIVES // EVIDENCE OF WORK"
         />
 

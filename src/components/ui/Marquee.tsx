@@ -5,7 +5,7 @@ const ITEMS = ['Java', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'React', 
 export const Marquee: React.FC = () => {
   const row = [...ITEMS, ...ITEMS];
   return (
-    <div className="marquee relative z-10 overflow-hidden border-y border-dossier-border-subtle py-6 bg-dossier-bg/70" aria-hidden>
+    <div className="marquee relative z-10 overflow-hidden border-y border-dossier-border-subtle py-6 bg-[#0B0908]/45 backdrop-blur-[1px]" aria-hidden>
       <div className="marquee-track flex w-max items-center gap-10 whitespace-nowrap">
         {row.map((t, i) => (
           <span key={i} className="flex items-center gap-10 font-serif text-3xl sm:text-5xl text-dossier-primary/80">

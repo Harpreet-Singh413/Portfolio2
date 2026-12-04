@@ -50,13 +50,8 @@ export const Ambient: React.FC = () => {
         ref={spot}
         aria-hidden
         className="hidden md:block fixed top-0 left-0 w-[600px] h-[600px] rounded-full pointer-events-none z-30 mix-blend-screen"
-        style={{ background: 'radial-gradient(circle, rgba(233,164,95,0.10) 0%, transparent 65%)' }}
+        style={{ background: 'radial-gradient(circle, rgba(233,164,95,0.08) 0%, transparent 65%)' }}
       />
-      <div aria-hidden className="fixed inset-0 pointer-events-none z-0">
-        <div className="absolute -top-40 -left-40 w-[620px] h-[620px] rounded-full blur-3xl opacity-40" style={{ background: 'radial-gradient(circle, rgba(233,164,95,0.16), transparent 70%)' }} />
-        <div className="absolute bottom-0 -right-40 w-[560px] h-[560px] rounded-full blur-3xl opacity-30" style={{ background: 'radial-gradient(circle, rgba(120,90,160,0.18), transparent 70%)' }} />
-      </div>
-      <div aria-hidden className="grain" />
     </>
   );
 };

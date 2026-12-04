@@ -7,7 +7,7 @@ import { Reveal } from '../motion/Reveal';
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-dossier-bg/85 backdrop-blur-[2px]">
+    <section id="about" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
           number="02"
@@ -42,12 +42,12 @@ export const About: React.FC = () => {
 
           {/* Right Column: Portrait Frame */}
           <Reveal direction="left" delay={200} duration={600} className="lg:col-span-5">
-            <div className="group relative mx-auto max-w-sm lg:max-w-md lg:ml-auto rounded-t-[999px] rounded-b-2xl overflow-hidden border border-dossier-border aspect-[4/5] bg-dossier-surface hover:border-dossier-accent/50 transition-colors duration-300">
+            <div className="group relative mx-auto max-w-sm lg:max-w-md lg:ml-auto rounded-xl overflow-hidden border border-dossier-border aspect-[4/5] bg-dossier-surface hover:border-dossier-accent/50 transition-colors duration-300">
               <img
                 src={siteConfig.avatar}
                 alt="Harpreet Singh"
                 loading="lazy"
-                className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-full object-cover object-top grayscale contrast-110 transition-all duration-700 group-hover:grayscale-0 group-hover:contrast-100 group-hover:scale-105"
               />
               <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-dossier-bg/95 via-dossier-bg/50 to-transparent" />
               <div className="absolute bottom-4 left-5 right-5 flex items-center justify-between text-xs text-dossier-primary/90">

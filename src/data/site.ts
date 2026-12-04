@@ -14,7 +14,7 @@ export const siteConfig = {
   about: {
     heading: "About",
     primaryStatement: "I build software that solves actual problems.",
-    body: "I’m a software engineering student focused on Java, Spring Boot and backend development, while exploring AI and modern web technologies.",
+    body: "I’m a CS student focused on Java, Spring Boot and backend development, while exploring AI and modern web technologies.",
   },
   resume: {
     path: "/resume/Harpreet-Singh-Resume.pdf",

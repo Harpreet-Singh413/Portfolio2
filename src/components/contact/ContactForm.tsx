@@ -46,53 +46,47 @@ export const ContactForm: React.FC = () => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5 bg-dossier-surface border border-dossier-border p-6 sm:p-8">
-      <div className="flex items-center justify-between pb-3 border-b border-dossier-border-subtle font-mono text-xs text-dossier-muted uppercase">
-        <span className="flex items-center gap-1.5">
-          <span className="w-1.5 h-1.5 rounded-full bg-dossier-accent" />
-          SEND A MESSAGE
-        </span>
-        <span className="text-dossier-secondary">SECURE INQUIRY</span>
-      </div>
+    <form onSubmit={handleSubmit} className="space-y-5 rounded-2xl bg-[#131110]/80 backdrop-blur-sm border border-dossier-border p-6 sm:p-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {/* Name Input */}
+        <div className="space-y-1.5">
+          <label htmlFor="name" className="block font-mono text-xs text-dossier-secondary">
+            Name
+          </label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            value={formData.name}
+            onChange={handleChange}
+            placeholder="Your name"
+            className="w-full rounded-xl px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors"
+          />
+        </div>
 
-      {/* Name Input */}
-      <div className="space-y-1.5">
-        <label htmlFor="name" className="block font-mono text-xs text-dossier-secondary uppercase tracking-wider">
-          FULL NAME <span className="text-dossier-accent">*</span>
-        </label>
-        <input
-          id="name"
-          name="name"
-          type="text"
-          required
-          value={formData.name}
-          onChange={handleChange}
-          placeholder="e.g. Alex Mercer"
-          className="w-full px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors"
-        />
-      </div>
-
-      {/* Email Input */}
-      <div className="space-y-1.5">
-        <label htmlFor="email" className="block font-mono text-xs text-dossier-secondary uppercase tracking-wider">
-          EMAIL ADDRESS <span className="text-dossier-accent">*</span>
-        </label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          required
-          value={formData.email}
-          onChange={handleChange}
-          placeholder="alex@company.com"
-          className="w-full px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors"
-        />
+        {/* Email Input */}
+        <div className="space-y-1.5">
+          <label htmlFor="email" className="block font-mono text-xs text-dossier-secondary">
+            Email
+          </label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            value={formData.email}
+            onChange={handleChange}
+            placeholder="you@example.com"
+            className="w-full rounded-xl px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors"
+          />
+        </div>
       </div>
 
       {/* Message Textarea */}
       <div className="space-y-1.5">
-        <label htmlFor="message" className="block font-mono text-xs text-dossier-secondary uppercase tracking-wider">
-          MESSAGE SPECIFICATION <span className="text-dossier-accent">*</span>
+        <label htmlFor="message" className="block font-mono text-xs text-dossier-secondary">
+          Message
         </label>
         <textarea
           id="message"
@@ -101,41 +95,41 @@ export const ContactForm: React.FC = () => {
           required
           value={formData.message}
           onChange={handleChange}
-          placeholder="Provide details regarding the project, role, or conversation topic..."
-          className="w-full px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors resize-y"
+          placeholder="Tell me about the role, project, or idea..."
+          className="w-full rounded-xl px-4 py-3 bg-dossier-bg border border-dossier-border text-dossier-primary placeholder:text-dossier-muted text-sm font-sans focus:outline-none focus:border-dossier-accent transition-colors resize-y"
         />
       </div>
 
       {/* Honest Feedback States */}
       {status === 'success' && (
-        <div className="p-4 bg-amber-950/40 border border-amber-500/40 text-amber-300 font-mono text-xs flex items-start gap-2.5">
+        <div className="rounded-xl p-4 bg-amber-950/40 border border-amber-500/40 text-amber-300 font-mono text-xs flex items-start gap-2.5">
           <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
           <div>
-            <div className="font-bold uppercase tracking-wider">TRANSMISSION CONFIRMED</div>
+            <div className="font-bold uppercase tracking-wider">Message Sent</div>
             <p className="mt-0.5 text-amber-200/90 font-sans">
-              Your inquiry has been successfully transmitted. Harpreet will review and follow up shortly.
+              Thanks for reaching out. Harpreet will review and follow up shortly.
             </p>
           </div>
         </div>
       )}
 
       {status === 'unconfigured' && (
-        <div className="p-4 bg-dossier-surface-elevated border border-dossier-accent/50 text-dossier-primary font-mono text-xs space-y-2.5">
+        <div className="rounded-xl p-4 bg-dossier-surface-elevated border border-dossier-accent text-dossier-primary font-mono text-xs space-y-2.5">
           <div className="flex items-start gap-2.5">
             <Mail className="w-4 h-4 text-dossier-accent shrink-0 mt-0.5" />
             <div>
               <div className="font-bold uppercase tracking-wider text-dossier-primary">
-                PREPARING DIRECT MAIL CLIENT
+                Opening Mail Client
               </div>
               <p className="mt-1 text-dossier-secondary font-sans text-xs leading-relaxed">
-                Your email application has been prompted with your message pre-filled. If it didn't open automatically, click the button below to complete transmission:
+                Your email app should open with your message pre-filled. If not, use the button below:
               </p>
             </div>
           </div>
           <div className="pt-1 pl-6">
             <a
               href={mailtoHref}
-              className="inline-flex items-center gap-1.5 px-4 py-2 bg-dossier-primary text-dossier-bg font-mono font-bold text-xs uppercase hover:bg-white transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 bg-dossier-primary text-dossier-bg font-medium text-xs hover:bg-dossier-accent transition-colors"
             >
               <Mail className="w-3.5 h-3.5" />
               <span>Launch Mail Client</span>
@@ -146,12 +140,12 @@ export const ContactForm: React.FC = () => {
       )}
 
       {status === 'error' && (
-        <div className="p-4 bg-rose-950/40 border border-rose-500/40 text-rose-300 font-mono text-xs flex items-start gap-2.5">
+        <div className="rounded-xl p-4 bg-rose-950/40 border border-rose-500/40 text-rose-300 font-mono text-xs flex items-start gap-2.5">
           <AlertCircle className="w-4 h-4 text-rose-400 shrink-0 mt-0.5" />
           <div className="space-y-1">
-            <div className="font-bold uppercase tracking-wider">TRANSMISSION NOTICE</div>
+            <div className="font-bold uppercase tracking-wider">Could Not Send</div>
             <p className="text-rose-200/90 font-sans text-xs">
-              {errorMessage || 'Unable to deliver message directly.'} You can reach Harpreet at:
+              {errorMessage || 'Unable to deliver message directly.'} You can email Harpreet directly at:
             </p>
             <a href={mailtoHref} className="inline-flex items-center gap-1 text-dossier-accent underline font-mono text-xs">
               {siteConfig.socials.email}
@@ -164,16 +158,16 @@ export const ContactForm: React.FC = () => {
       <button
         type="submit"
         disabled={status === 'submitting'}
-        className="w-full flex items-center justify-center gap-2 py-3.5 px-6 font-mono text-xs uppercase tracking-widest font-semibold bg-dossier-primary text-dossier-bg hover:bg-white active:scale-[0.99] disabled:opacity-50 transition-all cursor-pointer"
+        className="inline-flex items-center justify-center gap-2 rounded-full py-3 px-7 text-sm font-medium bg-dossier-accent text-dossier-bg hover:bg-dossier-primary active:scale-[0.99] disabled:opacity-50 transition-all cursor-pointer"
       >
         {status === 'submitting' ? (
           <>
-            <Loader2 className="w-4 h-4 animate-spin text-dossier-accent" />
-            <span>TRANSMITTING...</span>
+            <Loader2 className="w-4 h-4 animate-spin" />
+            <span>Sending...</span>
           </>
         ) : (
           <>
-            <span>SEND MESSAGE</span>
+            <span>Send message</span>
             <Send className="w-4 h-4" />
           </>
         )}
