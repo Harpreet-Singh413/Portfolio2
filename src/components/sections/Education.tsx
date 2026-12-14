@@ -13,7 +13,6 @@ export const Education: React.FC = () => {
     <section id="education" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="05"
           title="Education"
           subtitle="Where the fundamentals come from."
           metadata="CREDENTIALS // ACADEMIC TIMELINE"

@@ -9,7 +9,6 @@ export const Skills: React.FC = () => {
     <section id="skills" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="03"
           title="Toolkit"
           subtitle="What I reach for, grouped by what it does."
           metadata="TAXONOMY // SYSTEM RUNTIMES"

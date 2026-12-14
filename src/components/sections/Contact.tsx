@@ -12,7 +12,6 @@ export const Contact: React.FC = () => {
     <section id="contact" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="07"
           title="Let’s talk"
           subtitle="Open to internships and collaborations. I usually reply within a day."
           metadata="CONTACT // GET IN TOUCH"

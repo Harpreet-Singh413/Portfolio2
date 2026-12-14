@@ -40,7 +40,6 @@ export const Experience: React.FC = () => {
     <section id="experience" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="06"
           title="Experience"
           subtitle="Real code, real team, real deadlines."
           metadata="WORK HISTORY // VERIFIED TIMELINE"

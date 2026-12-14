@@ -10,7 +10,6 @@ export const About: React.FC = () => {
     <section id="about" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="02"
           title={siteConfig.about.heading}
           subtitle="The short version of how I think about building software."
           metadata="IDENTITY DOSSIER // PROFILE"

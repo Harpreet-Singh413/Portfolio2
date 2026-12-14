@@ -9,7 +9,6 @@ export const Projects: React.FC = () => {
     <section id="projects" className="py-20 md:py-28 border-b border-dossier-border-subtle bg-transparent">
       <Container>
         <SectionHeader
-          number="04"
           title="Selected work"
           metadata="ARCHIVES // EVIDENCE OF WORK"
         />

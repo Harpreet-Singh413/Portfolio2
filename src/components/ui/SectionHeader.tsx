@@ -2,26 +2,19 @@ import React from 'react';
 import { useInView } from '../motion/useInView';
 
 interface SectionHeaderProps {
-  number: string;
   title: string;
   subtitle?: string;
   metadata?: string;
   className?: string;
 }
 
-export const SectionHeader: React.FC<SectionHeaderProps> = ({ number, title, subtitle, className = '' }) => {
+export const SectionHeader: React.FC<SectionHeaderProps> = ({ title, subtitle, className = '' }) => {
   const { ref, inView } = useInView<HTMLDivElement>({ threshold: 0.15 });
   const ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
   return (
     <div ref={ref} className={`mb-12 sm:mb-16 ${className}`}>
       <div className="relative flex flex-col md:flex-row md:items-end md:justify-between gap-6 pb-8">
         <div>
-          <span
-            className="block font-mono text-xs tracking-widest text-dossier-accent mb-4 transition-opacity duration-700"
-            style={{ opacity: inView ? 1 : 0 }}
-          >
-            ( {number} )
-          </span>
           <div className="overflow-hidden pb-2">
             <h2
               className="font-serif text-5xl sm:text-6xl md:text-7xl leading-[0.95] tracking-tight text-dossier-primary transition-transform duration-[900ms]"
